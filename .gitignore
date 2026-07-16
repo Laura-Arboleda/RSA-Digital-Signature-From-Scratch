@@ -1,0 +1,9 @@
+# Ignorar archivos binarios de claves y firmas
+*.bin
+
+# Ignorar archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Ignorar archivos de prueba
+test_data.txt
